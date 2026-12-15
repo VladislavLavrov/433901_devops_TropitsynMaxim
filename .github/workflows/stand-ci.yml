@@ -5,7 +5,7 @@ on:
       - 'App_home/**'
       - '.github/workflows/stand-ci.yml'
   push:
-    branches: [master, main, homework-actions]
+    branches: [master]
     paths:
       - 'App_home/**'
       - '.github/workflows/stand-ci.yml'
@@ -19,7 +19,7 @@ jobs:
     defaults:
       run:
         shell: bash
-        working-directory: App_home
+        working-directory: App_home/Stand
     env:
       COMPOSE_PROJECT_NAME: standci
       STAND_DB_PASSWORD: ${{ github.run_id }}-stand-ci-db
