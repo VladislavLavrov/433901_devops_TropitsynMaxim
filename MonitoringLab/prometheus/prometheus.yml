@@ -1,0 +1,7 @@
+# Merge this job into the existing scrape_configs list on the shared Prometheus.
+scrape_configs:
+  - job_name: calculator16
+    metrics_path: /metrics
+    scrape_interval: 10s
+    static_configs:
+      - targets: ["calculator-host.example:5316"]
